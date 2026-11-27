@@ -41,3 +41,7 @@ temporary_disassembly/
 *.dll
 *.ovl
 *.bgi
+
+.agent/
+agent.md
+AGENT.md
